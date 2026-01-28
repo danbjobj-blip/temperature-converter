@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+ENV/
+# Python bytecode
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Project
+Sensitivity: Internal
+.env
+config.local
+*.log
